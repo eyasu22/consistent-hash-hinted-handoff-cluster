@@ -1,0 +1,34 @@
+version = "1.0"
+
+[metadata]
+name = "consistent-hash-hinted-handoff-cluster"
+title = "Consistent-Hash Hinted-Handoff Cluster"
+description = "Build a local multi-node KV cluster with consistent hashing, replica placement, hinted handoff for down nodes, lease-based hint replay and rebalance, and crash-safe concurrent writes."
+author_name = "odyssey"
+difficulty = "hard"
+category = "software_engineering"
+tags = [
+  "python",
+  "fastapi",
+  "sqlite",
+  "consistent_hashing",
+  "replication",
+  "hinted_handoff",
+  "systems_integration",
+]
+
+[agent]
+timeout_sec = 7200.0
+network_mode = "none"
+
+[verifier]
+timeout_sec = 600.0
+network_mode = "none"
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 5120
+gpus = 0
+network_mode = "none"
